@@ -6,7 +6,7 @@
         @keyframes pop{from{opacity:0;transform:translateY(-6px) scale(.4)}to{opacity:1;transform:none}}
 </style>
 <rect x="0.5" y="0.5" width="839" height="249.2" rx="14" fill="#F3F1EC" stroke="#DAD6CD"/>
-<text x="34" y="56" class="serif" font-size="31" fill="#151515">Every day, <tspan font-style="italic" fill="#0B7A75">one commit closer</tspan></text>
+<text x="34" y="56" class="serif" font-size="31" fill="#151515">Ship small, <tspan font-style="italic" fill="#0B7A75">ship often</tspan></text>
 <text x="806" y="54" class="mono" font-size="10.5" letter-spacing="1.6" fill="#6B6862" text-anchor="end">REFRESHED DAILY</text>
 <rect class="c" style="animation-delay:0.000s" x="34.0" y="92.0" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2025-11-23</title></rect>
 <rect class="c" style="animation-delay:0.022s" x="34.0" y="106.6" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2025-11-24</title></rect>
@@ -23,7 +23,7 @@
 <rect class="c" style="animation-delay:0.132s" x="48.6" y="165.0" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2025-12-05</title></rect>
 <rect class="c" style="animation-delay:0.154s" x="48.6" y="179.6" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2025-12-06</title></rect>
 <rect class="c" style="animation-delay:0.044s" x="63.2" y="92.0" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2025-12-07</title></rect>
-<text x="63.2" y="206.2" class="mono" font-size="10" fill="#6B6862">Des</text>
+<text x="63.2" y="206.2" class="mono" font-size="10" fill="#6B6862">Dec</text>
 <rect class="c" style="animation-delay:0.066s" x="63.2" y="106.6" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2025-12-08</title></rect>
 <rect class="c" style="animation-delay:0.088s" x="63.2" y="121.2" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2025-12-09</title></rect>
 <rect class="c" style="animation-delay:0.110s" x="63.2" y="135.8" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2025-12-10</title></rect>
@@ -175,7 +175,7 @@
 <rect class="c" style="animation-delay:0.594s" x="355.2" y="165.0" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2026-05-01</title></rect>
 <rect class="c" style="animation-delay:0.616s" x="355.2" y="179.6" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2026-05-02</title></rect>
 <rect class="c" style="animation-delay:0.506s" x="369.8" y="92.0" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2026-05-03</title></rect>
-<text x="369.8" y="206.2" class="mono" font-size="10" fill="#6B6862">Mei</text>
+<text x="369.8" y="206.2" class="mono" font-size="10" fill="#6B6862">May</text>
 <rect class="c" style="animation-delay:0.528s" x="369.8" y="106.6" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2026-05-04</title></rect>
 <rect class="c" style="animation-delay:0.550s" x="369.8" y="121.2" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2026-05-05</title></rect>
 <rect class="c" style="animation-delay:0.572s" x="369.8" y="135.8" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2026-05-06</title></rect>
@@ -269,7 +269,7 @@
 <rect class="c" style="animation-delay:0.880s" x="545.0" y="165.0" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2026-07-31</title></rect>
 <rect class="c" style="animation-delay:0.902s" x="545.0" y="179.6" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2026-08-01</title></rect>
 <rect class="c" style="animation-delay:0.792s" x="559.6" y="92.0" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2026-08-02</title></rect>
-<text x="559.6" y="206.2" class="mono" font-size="10" fill="#6B6862">Agu</text>
+<text x="559.6" y="206.2" class="mono" font-size="10" fill="#6B6862">Aug</text>
 <rect class="c" style="animation-delay:0.814s" x="559.6" y="106.6" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2026-08-03</title></rect>
 <rect class="c" style="animation-delay:0.836s" x="559.6" y="121.2" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2026-08-04</title></rect>
 <rect class="c" style="animation-delay:0.858s" x="559.6" y="135.8" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2026-08-05</title></rect>
@@ -334,7 +334,7 @@
 <rect class="c" style="animation-delay:1.078s" x="676.4" y="165.0" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2026-10-02</title></rect>
 <rect class="c" style="animation-delay:1.100s" x="676.4" y="179.6" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2026-10-03</title></rect>
 <rect class="c" style="animation-delay:0.990s" x="691.0" y="92.0" width="11.6" height="11.6" rx="2.6" fill="#0B7A75"><title>27 contributions · 2026-10-04</title></rect>
-<text x="691.0" y="206.2" class="mono" font-size="10" fill="#6B6862">Okt</text>
+<text x="691.0" y="206.2" class="mono" font-size="10" fill="#6B6862">Oct</text>
 <rect class="c" style="animation-delay:1.012s" x="691.0" y="106.6" width="11.6" height="11.6" rx="2.6" fill="#B7DDD6"><title>2 contributions · 2026-10-05</title></rect>
 <rect class="c" style="animation-delay:1.034s" x="691.0" y="121.2" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2026-10-06</title></rect>
 <rect class="c" style="animation-delay:1.056s" x="691.0" y="135.8" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2026-10-07</title></rect>
@@ -390,7 +390,7 @@
 <rect class="c" style="animation-delay:1.210s" x="793.2" y="135.8" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2026-11-25</title></rect>
 <rect class="c" style="animation-delay:1.232s" x="793.2" y="150.4" width="11.6" height="11.6" rx="2.6" fill="#B7DDD6"><title>1 contributions · 2026-11-26</title></rect>
 <rect class="c" style="animation-delay:1.254s" x="793.2" y="165.0" width="11.6" height="11.6" rx="2.6" fill="#DDD9D0"><title>0 contributions · 2026-11-27</title></rect>
-<rect class="c" style="animation-delay:1.276s" x="793.2" y="179.6" width="11.6" height="11.6" rx="2.6" fill="#B7DDD6"><title>2 contributions · 2026-11-28</title></rect>
+<rect class="c" style="animation-delay:1.276s" x="793.2" y="179.6" width="11.6" height="11.6" rx="2.6" fill="#B7DDD6"><title>4 contributions · 2026-11-28</title></rect>
 <text x="660" y="228.2" class="mono" font-size="10" fill="#6B6862">Less</text>
 <rect x="690" y="220.2" width="10" height="10" rx="2" fill="#DDD9D0"/>
 <rect x="704" y="220.2" width="10" height="10" rx="2" fill="#B7DDD6"/>
