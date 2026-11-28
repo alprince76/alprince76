@@ -13,7 +13,7 @@ import config  # noqa: E402
 import svgkit as K  # noqa: E402
 from svgkit import esc, fmt, label  # noqa: E402
 
-MONTHS_ID = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"]
+MONTHS_EN = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 
 
 def heatmap(data):
@@ -47,7 +47,7 @@ def heatmap(data):
                 m = int(d["date"][5:7])
                 if m != last_month and int(d["date"][8:]) <= 7:
                     out.append(f'<text x="{x:.1f}" y="{y0 + 7 * step + 12:.1f}" class="mono" font-size="10" '
-                               f'fill="{config.MUTED}">{MONTHS_ID[m - 1]}</text>')
+                               f'fill="{config.MUTED}">{MONTHS_EN[m - 1]}</text>')
                     last_month = m
 
     # legend
@@ -91,7 +91,7 @@ def stats(data):
                        f'fill="{config.ACCENT}" text-anchor="middle">{fmt(v)}</text>')
         m = int(k[5:7])
         out.append(f'<text x="{x + bw / 2}" y="{base + 16}" class="mono" font-size="10" fill="{config.MUTED}" '
-                   f'text-anchor="middle">{MONTHS_ID[m - 1]}</text>')
+                   f'text-anchor="middle">{MONTHS_EN[m - 1]}</text>')
 
     # kolom kanan
     rx = 560

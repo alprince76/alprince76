@@ -12,7 +12,7 @@ LAST_NAME = "Aziz"
 EYEBROW = "PRODUCT MANAGER & IT CONSULTANT · SAGARA"
 TAGLINE = [
     "I turn messy business problems into products people use,",
-    "lalu cerita prosesnya biar orang lain bisa ikut tumbuh.",
+    "and share the process so others can grow too.",
 ]
 WEBSITE_LABEL = "threads.net/@username  ↗"   # ganti ke link utama lu
 
@@ -26,34 +26,37 @@ INK = "#151515"
 MUTED = "#6B6862"
 HEAT = ["#DDD9D0", "#B7DDD6", "#7CC3B6", "#2E9C8F", "#0B7A75", "#06403D"]
 
-HEATMAP_TITLE = ("Every day,", "one commit closer")   # bagian kedua miring + warna accent
+HEATMAP_TITLE = ("Ship small,", "ship often")   # bagian kedua miring + warna accent
 
 # ---------- 3 kartu impact ----------
 # (label, angka besar, deskripsi pendek, warna latar, warna teks)
 IMPACT_CARDS = [
-    ("SHIP", "22.000+ users",
-     "ARALIA, aplikasi presensi BUMN di 10.000 unit kerja. Server down hari ke-2, kita fix pakai caching.",
+    ("SHIP", "22,000+ users",
+     "ARALIA, an attendance app for state-owned enterprises across 10,000 work units. Survived a day-2 outage with caching.",
      "#0B7A75", "#FFFFFF"),
     ("REVAMP", "Millions of users",
-     "Handle revamp PDDIKTI, platform data pendidikan tinggi nasional yang dipakai jutaan user.",
+     "Led the revamp of PDDIKTI, Indonesia's national higher-education data platform.",
      "#E4572E", "#FFFFFF"),
     ("AI-ASSISTED", "+35% faster",
-     "Produktivitas tim naik pakai AI-assisted development. Klien dari SG, Mesir, Australia.",
+     "Boosted team productivity with AI-assisted development, from idea to shipped product.",
      "#F2C14E", "#151515"),
 ]
 
 # ---------- Project yang lagi dikerjain ----------
 # (nama, deskripsi 2 baris, tag, warna dot)
 PROJECTS = [
-    ("kalkulator-hpp-umkm",
-     ["Hitung HPP & harga jual untuk UMKM.", "Dibangun in public, gratis dipakai."],
-     "#BuildInPublic · AI", "#0B7A75"),
-    ("catatan-pm",
-     ["Product knowledge dibahas pakai", "bahasa sehari-hari di Threads."],
-     "#CatatanPM · Writing", "#E4572E"),
-    ("bedah-app",
-     ["Gimana sebuah aplikasi dapet duit", "dan tumbuh, dibedah satu-satu."],
-     "#BedahApp · Research", "#C99A1E"),
+    ("aralia",
+     ["Attendance app for SOEs,", "22,000+ users, 10,000 units."],
+     "#Product · Enterprise", "#0B7A75"),
+    ("pddikti",
+     ["Revamped the national", "higher-education data platform."],
+     "#Revamp · GovTech", "#E4572E"),
+    ("sportgather",
+     ["Find people to play sports", "with, near you."],
+     "#SideProject · Sport", "#C99A1E"),
+    ("dolan",
+     ["Plan your trips,", "from idea to itinerary."],
+     "#SideProject · Travel", "#5B6CC9"),
 ]
 
 # ---------- Footer links (dipakai di README) ----------

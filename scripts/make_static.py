@@ -107,7 +107,9 @@ def projects():
     out = [f'<text x="34" y="54" font-family="{K.SERIF}" font-size="28" fill="{config.INK}">What I\'m '
            f'<tspan font-style="italic" fill="{config.ACCENT}">building</tspan></text>']
     gap = 12
-    cw = (K.W - 2 * 24 - 2 * gap) / 3
+    n = len(config.PROJECTS)
+    cw = (K.W - 2 * 24 - (n - 1) * gap) / n
+    desc_size = 11 if n > 3 else 11.5
     for i, (name, lines, tag, dot) in enumerate(config.PROJECTS):
         x = 24 + i * (cw + gap)
         out.append(f'<g class="k" style="animation-delay:{.1 + i * .12:.2f}s">')
@@ -116,7 +118,7 @@ def projects():
         out.append(f'<text x="{x + 32:.1f}" y="105" font-family="{K.MONO}" font-size="12.5" font-weight="700" '
                    f'fill="{config.INK}">{esc(name)}</text>')
         for j, ln in enumerate(lines[:2]):
-            out.append(f'<text x="{x + 16:.1f}" y="{134 + j * 17}" font-family="{K.SANS}" font-size="11.5" '
+            out.append(f'<text x="{x + 16:.1f}" y="{134 + j * 17}" font-family="{K.SANS}" font-size="{desc_size}" '
                        f'fill="#3A3833">{esc(ln)}</text>')
         out.append(f'<text x="{x + 16:.1f}" y="180" font-family="{K.MONO}" font-size="10" fill="{config.MUTED}">{esc(tag)}</text>')
         out.append("</g>")

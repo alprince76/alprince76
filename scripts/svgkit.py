@@ -17,7 +17,7 @@ def esc(s):
 
 
 def fmt(n):
-    return f"{n:,}".replace(",", ".")  # format Indonesia: 9.376
+    return f"{n:,}"  # English format: 9,376
 
 
 def svg(h, body, css="", w=W):

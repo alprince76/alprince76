@@ -9,27 +9,28 @@
 <rect x="20.0" y="20" width="258.7" height="168" rx="8" fill="#0B7A75"/>
 <text x="36.0" y="44" class="mono" font-size="10.5" letter-spacing="1.6" fill="#FFFFFF" text-anchor="start">SHIP</text>
 <text x="260.7" y="45" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#FFFFFF" text-anchor="end">→</text>
-<text x="36.0" y="92" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'DejaVu Serif',serif" font-style="italic" font-size="31" fill="#FFFFFF">22.000+ users</text>
-<text x="36.0" y="120" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#FFFFFF" opacity=".92">ARALIA, aplikasi presensi BUMN di</text>
-<text x="36.0" y="136" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#FFFFFF" opacity=".92">10.000 unit kerja. Server down hari</text>
-<text x="36.0" y="152" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#FFFFFF" opacity=".92">ke-2, kita fix pakai caching.</text>
+<text x="36.0" y="92" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'DejaVu Serif',serif" font-style="italic" font-size="31" fill="#FFFFFF">22,000+ users</text>
+<text x="36.0" y="120" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#FFFFFF" opacity=".92">ARALIA, an attendance app for state-</text>
+<text x="36.0" y="136" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#FFFFFF" opacity=".92">owned enterprises across 10,000 work</text>
+<text x="36.0" y="152" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#FFFFFF" opacity=".92">units. Survived a day-2 outage with</text>
+<text x="36.0" y="168" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#FFFFFF" opacity=".92">caching.</text>
 </g>
 <g class="k" style="animation-delay:0.15s">
 <rect x="290.7" y="20" width="258.7" height="168" rx="8" fill="#E4572E"/>
 <text x="306.6666666666667" y="44" class="mono" font-size="10.5" letter-spacing="1.6" fill="#FFFFFF" text-anchor="start">REVAMP</text>
 <text x="531.3" y="45" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#FFFFFF" text-anchor="end">→</text>
 <text x="306.7" y="92" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'DejaVu Serif',serif" font-style="italic" font-size="31" fill="#FFFFFF">Millions of users</text>
-<text x="306.7" y="120" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#FFFFFF" opacity=".92">Handle revamp PDDIKTI, platform data</text>
-<text x="306.7" y="136" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#FFFFFF" opacity=".92">pendidikan tinggi nasional yang</text>
-<text x="306.7" y="152" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#FFFFFF" opacity=".92">dipakai jutaan user.</text>
+<text x="306.7" y="120" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#FFFFFF" opacity=".92">Led the revamp of PDDIKTI, Indonesia's</text>
+<text x="306.7" y="136" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#FFFFFF" opacity=".92">national higher-education data</text>
+<text x="306.7" y="152" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#FFFFFF" opacity=".92">platform.</text>
 </g>
 <g class="k" style="animation-delay:0.30s">
 <rect x="561.3" y="20" width="258.7" height="168" rx="8" fill="#F2C14E"/>
 <text x="577.3333333333334" y="44" class="mono" font-size="10.5" letter-spacing="1.6" fill="#151515" text-anchor="start">AI-ASSISTED</text>
 <text x="802.0" y="45" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="14" fill="#151515" text-anchor="end">→</text>
 <text x="577.3" y="92" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'DejaVu Serif',serif" font-style="italic" font-size="31" fill="#151515">+35% faster</text>
-<text x="577.3" y="120" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#151515" opacity=".92">Produktivitas tim naik pakai AI-</text>
-<text x="577.3" y="136" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#151515" opacity=".92">assisted development. Klien dari SG,</text>
-<text x="577.3" y="152" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#151515" opacity=".92">Mesir, Australia.</text>
+<text x="577.3" y="120" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#151515" opacity=".92">Boosted team productivity with AI-</text>
+<text x="577.3" y="136" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#151515" opacity=".92">assisted development, from idea to</text>
+<text x="577.3" y="152" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#151515" opacity=".92">shipped product.</text>
 </g>
 </svg>

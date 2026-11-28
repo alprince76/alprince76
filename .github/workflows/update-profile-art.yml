@@ -22,7 +22,9 @@ jobs:
       - run: pip install -r scripts/requirements.txt
       - run: python scripts/fetch_contributions.py
       - run: python scripts/render_contrib.py
+      - name: Bust GitHub image cache
+        run: sed -i -E "s/(contrib-(heatmap|stats)\.svg)\?v=[0-9]+/\1?v=$(date +%s)/g" README.md
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: refresh contribution graph [skip ci]"
-          file_pattern: "data/contributions.json contrib-heatmap.svg contrib-stats.svg"
+          file_pattern: "data/contributions.json contrib-heatmap.svg contrib-stats.svg README.md"
