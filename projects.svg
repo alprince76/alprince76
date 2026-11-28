@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="214" viewBox="0 0 840 214" role="img">
+<style>
+  .serif{font-family:'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'DejaVu Serif',serif} .sans{font-family:-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif} .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+  .k{opacity:0;animation:rise .6s cubic-bezier(.2,.8,.2,1) forwards}
+        @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+</style>
+<rect x="0.5" y="0.5" width="839" height="213" rx="14" fill="#F3F1EC" stroke="#DAD6CD"/>
+<text x="34" y="54" font-family="'Iowan Old Style','Palatino Linotype',Palatino,Georgia,'DejaVu Serif',serif" font-size="28" fill="#151515">What I'm <tspan font-style="italic" fill="#0B7A75">building</tspan></text>
+<g class="k" style="animation-delay:0.10s">
+<rect x="24.0" y="76" width="256.0" height="118" rx="8" fill="#FFFFFF" stroke="#DEDAD2"/>
+<circle cx="44.0" cy="101" r="4" fill="#0B7A75"/>
+<text x="56.0" y="105" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" font-weight="700" fill="#151515">kalkulator-hpp-umkm</text>
+<text x="40.0" y="134" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#3A3833">Hitung HPP &amp; harga jual untuk UMKM.</text>
+<text x="40.0" y="151" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#3A3833">Dibangun in public, gratis dipakai.</text>
+<text x="40.0" y="180" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10" fill="#6B6862">#BuildInPublic · AI</text>
+</g>
+<g class="k" style="animation-delay:0.22s">
+<rect x="292.0" y="76" width="256.0" height="118" rx="8" fill="#FFFFFF" stroke="#DEDAD2"/>
+<circle cx="312.0" cy="101" r="4" fill="#E4572E"/>
+<text x="324.0" y="105" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" font-weight="700" fill="#151515">catatan-pm</text>
+<text x="308.0" y="134" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#3A3833">Product knowledge dibahas pakai</text>
+<text x="308.0" y="151" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#3A3833">bahasa sehari-hari di Threads.</text>
+<text x="308.0" y="180" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10" fill="#6B6862">#CatatanPM · Writing</text>
+</g>
+<g class="k" style="animation-delay:0.34s">
+<rect x="560.0" y="76" width="256.0" height="118" rx="8" fill="#FFFFFF" stroke="#DEDAD2"/>
+<circle cx="580.0" cy="101" r="4" fill="#C99A1E"/>
+<text x="592.0" y="105" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" font-weight="700" fill="#151515">bedah-app</text>
+<text x="576.0" y="134" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#3A3833">Gimana sebuah aplikasi dapet duit</text>
+<text x="576.0" y="151" font-family="-apple-system,'Segoe UI',Inter,Helvetica,Arial,'DejaVu Sans',sans-serif" font-size="11.5" fill="#3A3833">dan tumbuh, dibedah satu-satu.</text>
+<text x="576.0" y="180" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="10" fill="#6B6862">#BedahApp · Research</text>
+</g>
+</svg>
