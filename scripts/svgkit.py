@@ -20,14 +20,14 @@ def fmt(n):
     return f"{n:,}"  # English format: 9,376
 
 
-def svg(h, body, css="", w=W):
+def svg(h, body, css="", w=W, bg=None, border="#DAD6CD"):
     anim = "" if STATIC else css
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img">
 <style>
   .serif{{font-family:{SERIF}}} .sans{{font-family:{SANS}}} .mono{{font-family:{MONO}}}
   {anim}
 </style>
-<rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="14" fill="{config.BG}" stroke="#DAD6CD"/>
+<rect x="0.5" y="0.5" width="{w-1}" height="{h-1}" rx="14" fill="{bg or config.BG}" stroke="{border}"/>
 {body}
 </svg>
 """

@@ -28,9 +28,9 @@ def heatmap(data):
     out = []
 
     a, b = config.HEATMAP_TITLE
-    out.append(f'<text x="{x0}" y="56" class="serif" font-size="31" fill="{config.INK}">{esc(a)} '
-               f'<tspan font-style="italic" fill="{config.ACCENT}">{esc(b)}</tspan></text>')
-    out.append(label(K.W - 34, 54, "REFRESHED DAILY", anchor="end"))
+    out.append(f'<text x="{x0}" y="56" class="serif" font-size="31" fill="{config.HEAT_TEXT}">{esc(a)} '
+               f'<tspan font-style="italic" fill="{config.HEAT_ACCENT}">{esc(b)}</tspan></text>')
+    out.append(label(K.W - 34, 54, "REFRESHED DAILY", color=config.HEAT_MUTED, anchor="end"))
 
     last_month = None
     for wi, week in enumerate(weeks):
@@ -47,23 +47,24 @@ def heatmap(data):
                 m = int(d["date"][5:7])
                 if m != last_month and int(d["date"][8:]) <= 7:
                     out.append(f'<text x="{x:.1f}" y="{y0 + 7 * step + 12:.1f}" class="mono" font-size="10" '
-                               f'fill="{config.MUTED}">{MONTHS_EN[m - 1]}</text>')
+                               f'fill="{config.HEAT_MUTED}">{MONTHS_EN[m - 1]}</text>')
                     last_month = m
 
     # legend
     ly = y0 + 7 * step + 26
     lx = K.W - 34 - 6 * 14 - 62
-    out.append(f'<text x="{lx}" y="{ly + 8}" class="mono" font-size="10" fill="{config.MUTED}">Less</text>')
+    out.append(f'<text x="{lx}" y="{ly + 8}" class="mono" font-size="10" fill="{config.HEAT_MUTED}">Less</text>')
     for i, c in enumerate(config.HEAT):
         out.append(f'<rect x="{lx + 30 + i * 14}" y="{ly}" width="10" height="10" rx="2" fill="{c}"/>')
-    out.append(f'<text x="{lx + 30 + 6 * 14 + 4}" y="{ly + 8}" class="mono" font-size="10" fill="{config.MUTED}">More</text>')
+    out.append(f'<text x="{lx + 30 + 6 * 14 + 4}" y="{ly + 8}" class="mono" font-size="10" fill="{config.HEAT_MUTED}">More</text>')
 
     css = """.c{transform-box:fill-box;transform-origin:center;opacity:0;
         animation:pop .45s cubic-bezier(.2,.8,.3,1.2) forwards}
         @keyframes pop{from{opacity:0;transform:translateY(-6px) scale(.4)}to{opacity:1;transform:none}}"""
     if K.STATIC:
         css = ""
-    return K.svg(y0 + 7 * step + 56, "\n".join(out), css)
+    return K.svg(y0 + 7 * step + 56, "\n".join(out), css,
+                 bg=config.HEAT_BG, border=config.HEAT_BORDER)
 
 
 def stats(data):
