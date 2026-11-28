@@ -10,7 +10,7 @@ import textwrap
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageDraw, ImageFont, ImageOps
+from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -18,8 +18,13 @@ import config  # noqa: E402
 import svgkit as K  # noqa: E402
 from svgkit import esc, label  # noqa: E402
 
-RAMP = " .`:-=+*cs#%@"  # terang (jarang) -> gelap (padat)
-COLS, ROWS = 64, 34
+RAMP = " .:-=+*#%@"  # terang (jarang) -> gelap (padat)
+COLS, ROWS = 92, 52
+FONT_SIZE, LINE_H = 5.2, 5.2
+ART_W = 280                 # lebar potret di SVG; tingginya ROWS * LINE_H
+PHOTO_ZOOM = 0.76           # lebar crop relatif ke lebar foto; makin kecil = wajah makin besar
+PHOTO_GAMMA = 0.85          # < 1 = midtone (kulit) lebih terang
+PHOTO_CONTRAST = 1.35       # > 1 = beda rambut / kulit / jas lebih tegas
 
 
 def portrait_image():
@@ -43,10 +48,33 @@ def portrait_image():
     return img
 
 
+def head_crop(img, aspect):
+    """Crop dari atas, dipusatkan ke kepala, dengan rasio sama seperti area potret."""
+    a = np.asarray(img)
+    ys, xs = np.nonzero(a < 250)
+    top, height = ys.min(), ys.max() - ys.min()
+    cx = np.median(xs[ys < top + height * 0.3])   # tengah kepala
+    w = img.width * PHOTO_ZOOM
+    h = w / aspect
+    left = int(round(cx - w / 2))
+    upper = int(round(top - h * 0.02))
+    canvas = Image.new("L", (int(round(w)), int(round(h))), 255)
+    canvas.paste(img, (-left, -upper))
+    return canvas
+
+
 def ascii_rows():
     img = portrait_image()
-    img = ImageOps.fit(img, (COLS, ROWS), Image.LANCZOS)  # karakter mono ~2:1, grid sudah dikompensasi
+    aspect = ART_W / (ROWS * LINE_H)
+    is_photo = (ROOT / "assets" / "photo-prepped.png").exists()
+    if is_photo:
+        img = head_crop(img, aspect).filter(ImageFilter.UnsharpMask(radius=6, percent=90))
+        img = img.resize((COLS, ROWS), Image.LANCZOS)
+    else:
+        img = ImageOps.fit(img, (int(640), int(640 / aspect))).resize((COLS, ROWS), Image.LANCZOS)
     a = np.asarray(img, dtype=float) / 255.0
+    if is_photo:
+        a = np.clip((a ** PHOTO_GAMMA - 0.5) * PHOTO_CONTRAST + 0.5, 0, 1)
     idx = ((1 - a) * (len(RAMP) - 1)).round().astype(int)
     return ["".join(RAMP[i] for i in row) for row in idx]
 
@@ -69,13 +97,13 @@ def hero():
 
     # ASCII portrait, diketik baris per baris
     rows = ascii_rows()
-    fs, lh = 7.2, 8.2
-    px, py = 500, 30
+    px, py = 510, 28
     for i, row in enumerate(rows):
         if not row.strip():
             continue
-        out.append(f'<text class="row" style="animation-delay:{.3 + i * .045:.3f}s" x="{px}" y="{py + i * lh:.1f}" '
-                   f'font-family="{K.MONO}" font-size="{fs}" fill="#2B2A27" xml:space="preserve">{esc(row)}</text>')
+        out.append(f'<text class="row" style="animation-delay:{.3 + i * .03:.3f}s" x="{px}" y="{py + i * LINE_H:.1f}" '
+                   f'font-family="{K.MONO}" font-size="{FONT_SIZE}" font-weight="700" fill="#151515" '
+                   f'textLength="{ART_W}" lengthAdjust="spacingAndGlyphs" xml:space="preserve">{esc(row)}</text>')
 
     css = """.f{opacity:0;animation:up .7s cubic-bezier(.2,.8,.2,1) forwards}
         @keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}

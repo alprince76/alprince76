@@ -12,14 +12,15 @@ from pathlib import Path
 import cv2
 import numpy as np
 from PIL import Image
-from rembg import remove
+from rembg import new_session, remove
 
 ROOT = Path(__file__).resolve().parent.parent
 
 
 def main(src):
     img = Image.open(src).convert("RGBA")
-    cut = remove(img)                                      # 1. hapus background
+    # model kecil (~43 MB); default rembg bisa ~1 GB
+    cut = remove(img, session=new_session("silueta"))      # 1. hapus background
     white = Image.new("RGBA", cut.size, (255, 255, 255, 255))
     comp = Image.alpha_composite(white, cut).convert("L")  # 2. tempel di atas putih
     arr = np.array(comp)
