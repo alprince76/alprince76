@@ -24,7 +24,7 @@ BG = "#F3F1EC"            # kertas off-white (editorial)
 PANEL = "#EAE7E0"
 INK = "#151515"
 MUTED = "#6B6862"
-HEAT = ["#DDD9D0", "#B7DDD6", "#7CC3B6", "#2E9C8F", "#0B7A75", "#06403D"]
+HEAT = ["#E2DFD7", "#4FCBB5", "#22AD98", "#108A7E", "#0A6761", "#043D3A"]
 
 HEATMAP_TITLE = ("Ship small,", "ship often")   # bagian kedua miring + warna accent
 
