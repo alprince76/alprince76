@@ -14,7 +14,7 @@ TAGLINE = [
     "I turn messy business problems into products people use,",
     "and share the process so others can grow too.",
 ]
-WEBSITE_LABEL = "threads.net/@username  ↗"   # ganti ke link utama lu
+WEBSITE_LABEL = "kemaldon.framer.website  ↗"
 
 # ---------- Warna brand ----------
 # "Sagara" = samudra → palet ocean/teal
@@ -61,7 +61,7 @@ PROJECTS = [
 
 # ---------- Footer links (dipakai di README) ----------
 LINKS = [
-    ("threads", "https://www.threads.net/@username"),
-    ("linkedin", "https://www.linkedin.com/in/username"),
-    ("email", "mailto:you@example.com"),
+    ("threads", "https://www.threads.com/@kemaldon"),
+    ("linkedin", "https://www.linkedin.com/in/kemaldon/"),
+    ("website", "https://kemaldon.framer.website/"),
 ]

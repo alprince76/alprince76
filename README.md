@@ -20,8 +20,8 @@
 
 <br><br>
 
-<a href="https://www.threads.net/@username">threads</a> ·
-<a href="https://www.linkedin.com/in/username">linkedin</a> ·
-<a href="mailto:you@example.com">email</a>
+<a href="https://www.threads.com/@kemaldon">threads</a> ·
+<a href="https://www.linkedin.com/in/kemaldon/">linkedin</a> ·
+<a href="https://kemaldon.framer.website/">website</a>
 
 </div>
